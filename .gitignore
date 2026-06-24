@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+bot.log
+*.zip
+*.exe
+dist/
+stats.txt
+user_settings.json
+bot_users.json
+news_stats.txt
+.env
